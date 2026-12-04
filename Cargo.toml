@@ -11,3 +11,6 @@ members = [
     "embedded-io-async",
     "embedded-io-adapters",
 ]
+
+[workspace.package]
+rust-version = "1.85"
