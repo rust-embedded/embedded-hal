@@ -101,7 +101,7 @@ impl<T: Error> Error for AtomicError<T> {
     }
 }
 
-unsafe impl<T> Send for AtomicDevice<'_, T> {}
+// Soundness: AtomicDevice<'a, T> is automatically Send iff AtomicCell<T>: Sync (i.e., T: Send).
 
 impl<'a, T> AtomicDevice<'a, T>
 where
