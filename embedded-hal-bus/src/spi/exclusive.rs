@@ -47,6 +47,18 @@ impl<BUS, CS, D> ExclusiveDevice<BUS, CS, D> {
     pub fn bus_mut(&mut self) -> &mut BUS {
         &mut self.bus
     }
+
+    /// Return a reference to the underlying `cs` pin.
+    #[inline]
+    pub fn cs(&self) -> &CS {
+        &self.cs
+    }
+
+    /// Return a mutable reference to the underlying `cs` pin.
+    #[inline]
+    pub fn cs_mut(&mut self) -> &mut CS {
+        &mut self.cs
+    }
 }
 
 impl<BUS, CS> ExclusiveDevice<BUS, CS, super::NoDelay> {
