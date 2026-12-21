@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ## [Unreleased]
 
 - Added `core::error::Error` implementations for every custom `impl Error`
-- Increased MSRV to 1.83 due to `core::error::Error` & mutable reference in const context.
+- Increased MSRV to 1.85 due to dependencies.
 
 ## [v1.0.0] - 2023-12-28
 
