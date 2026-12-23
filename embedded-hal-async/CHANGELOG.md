@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 ### Added
 - Add `async` versions of `OutputPin`, `StatefulOutputPin` and `InputPin`.
 - Re-export `digital` error types from `embedded-hal`.
+- Increased MSRV to 1.85 due to dependencies.
 
 ## [v1.0.0] - 2023-12-28
 
