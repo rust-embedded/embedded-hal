@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Fixed broken links in the crate documentation.
 - Increased MSRV to 1.83 due to `core::error::Error` & mutable reference in const context.
 
 ## 0.7.1 - 2025-09-30

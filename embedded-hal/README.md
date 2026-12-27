@@ -87,15 +87,15 @@ to your crate before publishing it!
 This crate is guaranteed to compile on stable Rust 1.60 and up. It *might*
 compile with older versions but that may change in any new patch release.
 
-See [here](../docs/msrv.md) for details on how the MSRV may be upgraded.
+See [here](https://github.com/rust-embedded/embedded-hal/blob/master/docs/msrv.md) for details on how the MSRV may be upgraded.
 
 ## License
 
 Licensed under either of
 
-- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or
+- Apache License, Version 2.0 ([LICENSE-APACHE](https://github.com/rust-embedded/embedded-hal/blob/master/embedded-hal/LICENSE-APACHE) or
   <http://www.apache.org/licenses/LICENSE-2.0>)
-- MIT license ([LICENSE-MIT](LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
+- MIT license ([LICENSE-MIT](https://github.com/rust-embedded/embedded-hal/blob/master/embedded-hal/LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
 
 at your option.
 

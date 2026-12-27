@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+- Fixed broken links in the crate documentation.
 - Added `core::error::Error` implementations for every custom `impl Error`
 - Increased MSRV to 1.85 due to dependencies.
 - Bumped `defmt` to v1
