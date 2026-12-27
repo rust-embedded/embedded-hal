@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Fixed broken links in the crate documentation.
 - Add `Cursor` type, an `embedded-io` equivalent of `std::io::Cursor`.
 - Add `alloc` and `defmt` Cargo features.
 - Increased MSRV to 1.85 due to dependencies.

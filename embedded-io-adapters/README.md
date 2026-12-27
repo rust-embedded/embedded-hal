@@ -35,7 +35,7 @@ provided those crates implement the corresponding std traits.
 This crate is guaranteed to compile on stable Rust 1.60 and up. It *might*
 compile with older versions but that may change in any new patch release.
 
-See [here](../docs/msrv.md) for details on how the MSRV may be upgraded.
+See [here](https://github.com/rust-embedded/embedded-hal/blob/master/docs/msrv.md) for details on how the MSRV may be upgraded.
 
 Enabling any of the `tokio-*` or `futures-*` Cargo features requires Rust 1.75 or higher.
 
@@ -43,9 +43,9 @@ Enabling any of the `tokio-*` or `futures-*` Cargo features requires Rust 1.75 o
 
 Licensed under either of
 
-- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or
+- Apache License, Version 2.0 ([LICENSE-APACHE](https://github.com/rust-embedded/embedded-hal/blob/master/embedded-io-adapters/LICENSE-APACHE) or
   <http://www.apache.org/licenses/LICENSE-2.0>)
-- MIT license ([LICENSE-MIT](LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
+- MIT license ([LICENSE-MIT](https://github.com/rust-embedded/embedded-hal/blob/master/embedded-io-adapters/LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
 
 at your option.
 

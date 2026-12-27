@@ -46,7 +46,7 @@ provides mechanisms to obtain multiple `I2c` instances out of a single `I2c` ins
 This crate is guaranteed to compile on stable Rust 1.60 and up. It *might*
 compile with older versions but that may change in any new patch release.
 
-See [here](../docs/msrv.md) for details on how the MSRV may be upgraded.
+See [here](https://github.com/rust-embedded/embedded-hal/blob/master/docs/msrv.md) for details on how the MSRV may be upgraded.
 
 Enabling the `async` Cargo features requires Rust 1.75 or higher.
 
@@ -54,9 +54,9 @@ Enabling the `async` Cargo features requires Rust 1.75 or higher.
 
 Licensed under either of
 
-- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE) or
+- Apache License, Version 2.0 ([LICENSE-APACHE](https://github.com/rust-embedded/embedded-hal/blob/master/embedded-hal-bus/LICENSE-APACHE) or
   <http://www.apache.org/licenses/LICENSE-2.0>)
-- MIT license ([LICENSE-MIT](LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
+- MIT license ([LICENSE-MIT](https://github.com/rust-embedded/embedded-hal/blob/master/embedded-hal-bus/LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
 
 at your option.
 

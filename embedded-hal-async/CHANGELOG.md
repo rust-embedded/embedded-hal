@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+- Fixed broken links in the crate documentation.
+
 ### Added
 - Add `async` versions of `OutputPin`, `StatefulOutputPin` and `InputPin`.
 - Re-export `digital` error types from `embedded-hal`.
