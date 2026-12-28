@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Increased MSRV to 1.85 due to dependencies.
 - Bumped `defmt` to v1
 - `defmt-03` feature is now named `defmt`
+- Added CAN FD support
 
 ### Added
 
