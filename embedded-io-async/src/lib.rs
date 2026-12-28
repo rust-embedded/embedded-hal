@@ -61,6 +61,9 @@ pub trait Read: ErrorType {
     /// This function calls `read()` in a loop until exactly `buf.len()` bytes have
     /// been read, waiting if needed.
     ///
+    /// The default implementation returns the first read error as [`ReadExactError::Other`].
+    /// It does not retry [`ErrorKind::Interrupted`], even if some bytes have already been read.
+    ///
     /// This function is not side-effect-free on cancel (AKA "cancel-safe"), i.e. if you cancel (drop) a returned
     /// future that hasn't completed yet, some bytes might have already been read, which will get lost.
     async fn read_exact(&mut self, mut buf: &mut [u8]) -> Result<(), ReadExactError<Self::Error>> {

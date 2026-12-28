@@ -14,6 +14,11 @@ targets.
 
 ## Differences with `std::io`
 
+- The default `Read::read_exact` propagates `ErrorKind::Interrupted`. The
+  [standard library](https://doc.rust-lang.org/std/io/trait.Read.html#method.read_exact)
+  retries the interrupted read. To handle interruptions yourself, loop over
+  `read` on the unfilled part of the buffer. Stop when the buffer is full,
+  `read` returns `Ok(0)`, or another error occurs.
 - `Error` is an associated type. This allows each implementor to return its own error type,
   while avoiding `dyn` or `Box`. This is consistent with how errors are handled in [`embedded-hal`](https://github.com/rust-embedded/embedded-hal/).
 - In `std::io`, the `Read`/`Write` traits might be blocking or non-blocking (i.e. returning `WouldBlock` errors) depending on the file descriptor's mode, which is only known at run-time. This allows passing a non-blocking stream to code that expects a blocking
