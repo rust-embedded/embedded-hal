@@ -349,6 +349,9 @@ pub trait Read: ErrorType {
     /// This function calls `read()` in a loop until exactly `buf.len()` bytes have
     /// been read, blocking if needed.
     ///
+    /// The default implementation returns the first read error as [`ReadExactError::Other`].
+    /// It does not retry [`ErrorKind::Interrupted`], even if some bytes have already been read.
+    ///
     /// If you are using [`ReadReady`] to avoid blocking, you should not use this function.
     /// `ReadReady::read_ready()` returning true only guarantees the first call to `read()` will
     /// not block, so this function may still block in subsequent calls.
